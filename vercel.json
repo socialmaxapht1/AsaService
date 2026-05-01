@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 2,
   "name": "vercel-AsaRAD",
   "rewrites": [
     { "source": "/(.*)", "destination": "/index" }
